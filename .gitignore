@@ -1,0 +1,16 @@
+credentials/
+tokens/
+.venv/
+venv/
+.cursor/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+config.yaml
+*.log
+.DriveLinkUploader/
+temp/
+*.tmp
+~$*

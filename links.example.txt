@@ -1,0 +1,3 @@
+# نمونه لینک‌ها — هر خط یک URL
+# https://example.com/file.zip
+# https://www.mediafire.com/file/xxxxx/sample.zip
